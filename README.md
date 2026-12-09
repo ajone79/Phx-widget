@@ -13,3 +13,8 @@ Incursions and tournaments are not moved: they run on their own regional times.
 ## Build
 Push to `main`: GitHub Actions runs the unit tests, builds the APK and publishes it as a release (same as the bus widget).
 Install the APK, then long-press the home screen > Widgets > Phx Widget. Pick your ops level on the settings screen.
+
+## HMB widget (`hmb-app/`)
+A copy of the widget for the HMB (Hold My Beer) alliance: own app id (`com.holdmybeer.widget`) so it installs alongside
+Phx, beer artwork, territory from the `hmb_territory_schedule` table, no raid timers. Pushes touching `hmb-app/`
+build it with `build-hmb-apk.yml` and publish an `hmb-build-N` release.
